@@ -3,7 +3,7 @@ A data analysis project developed using **Python and Jupyter Notebook** to explo
 ## 📓 Jupyter Notebook
 
 👉 [Open Supermarket Sales Analysis](http://localhost:8888/notebooks/supermarketsales.ipynb)
----
+
 
 ## ✨ Features
 
@@ -25,7 +25,7 @@ A data analysis project developed using **Python and Jupyter Notebook** to explo
 | 🧪 **Statistical Analysis** | Applies statistical techniques to understand relationships and patterns in the dataset. |
 | 💡 **Business Insights** | Generates useful insights from the analyzed supermarket sales data. |
 
----
+
 
 ## 🛠️ Technology Stack
 
@@ -40,7 +40,7 @@ A data analysis project developed using **Python and Jupyter Notebook** to explo
 | **Machine Learning Utilities** | Scikit-learn |
 | **Dataset** | Supermarket Sales Dataset |
 
----
+
 
 ## ⚙️ How It Works
 
@@ -48,7 +48,7 @@ The project follows a complete data analysis workflow from loading the dataset t
 
 ### 🔄 Working Flow
 
-```text
+
 Supermarket Sales Dataset
           ↓
      Load Dataset
@@ -81,7 +81,6 @@ The analysis helps identify important patterns in supermarket sales data, includ
 - 🔗 Relationships between sales-related variables
 - 📦 Identification of unusual values and outliers
 
----
 
 ## 🎯 Project Objectives
 
@@ -92,7 +91,7 @@ The analysis helps identify important patterns in supermarket sales data, includ
 - Perform correlation and statistical analysis.
 - Extract useful business insights from the dataset.
 
----
+
 
 ## 📊 Visualizations
 
@@ -105,7 +104,7 @@ The notebook includes:
 - 📉 Distribution Plots
 - 📋 Summary Statistics
 
----
+
 
 ## 🧠 Skills Demonstrated
 
@@ -118,10 +117,6 @@ The notebook includes:
 - Correlation Analysis
 - Outlier Detection
 - Business Data Interpretation
-
-## 👩‍💻 Author
-
-**Radhika**
 
 ### 📌 Project: Supermarket Sales Distribution
 
